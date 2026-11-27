@@ -1,6 +1,6 @@
 # autogen-ext-hubris
 
-An [AutoGen](https://microsoft.github.io/autogen/) extension client preconfigured for [Hubris](https://hubris.pw) — a ruble-billed, OpenAI-compatible LLM gateway giving access to 400+ models (OpenAI, Anthropic, Google, and more) behind a single API key.
+An [AutoGen](https://microsoft.github.io/autogen/) extension client preconfigured for [Hubris](https://hubris.pro) — a ruble-billed, OpenAI-compatible LLM gateway giving access to 400+ models (OpenAI, Anthropic, Google, and more) behind a single API key.
 
 ## Installation
 
@@ -15,11 +15,11 @@ from autogen_ext_hubris import HubrisChatCompletionClient
 
 client = HubrisChatCompletionClient(
     model="anthropic/claude-sonnet-5",
-    api_key="sk-gw-...",  # create one at https://hubris.pw/keys
+    api_key="sk-gw-...",  # create one at https://hubris.pro/keys
 )
 ```
 
-`HubrisChatCompletionClient` is a thin subclass of `OpenAIChatCompletionClient` — it presets `base_url` to Hubris's endpoint and resolves `model_info` for known catalog models. Model IDs always use the full `vendor/model` form shown in the [catalog](https://hubris.pw/models) — there's no alias resolution, an unprefixed name 404s. For a model not in the built-in registry, pass `model_info` explicitly:
+`HubrisChatCompletionClient` is a thin subclass of `OpenAIChatCompletionClient` — it presets `base_url` to Hubris's endpoint and resolves `model_info` for known catalog models. Model IDs always use the full `vendor/model` form shown in the [catalog](https://hubris.pro/models) — there's no alias resolution, an unprefixed name 404s. For a model not in the built-in registry, pass `model_info` explicitly:
 
 ```python
 from autogen_core.models import ModelFamily, ModelInfo
@@ -38,4 +38,4 @@ client = HubrisChatCompletionClient(
 )
 ```
 
-See the full model catalog at [hubris.pw/models](https://hubris.pw/models) and docs at [hubris.pw/docs/integrations/autogen](https://hubris.pw/docs/integrations/autogen).
+See the full model catalog at [hubris.pro/models](https://hubris.pro/models) and docs at [hubris.pro/docs/integrations/autogen](https://hubris.pro/docs/integrations/autogen).

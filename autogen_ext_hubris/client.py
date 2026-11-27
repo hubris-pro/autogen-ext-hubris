@@ -7,9 +7,9 @@ from typing import Any
 from autogen_core.models import ModelFamily, ModelInfo
 from autogen_ext.models.openai import OpenAIChatCompletionClient
 
-BASE_URL = "https://api.hubris.pw/v1"
+BASE_URL = "https://api.hubris.pro/v1"
 
-# A representative subset of the Hubris catalog (https://hubris.pw/models).
+# A representative subset of the Hubris catalog (https://hubris.pro/models).
 # Model IDs are the full `vendor/model` form the Hubris API requires — there
 # is no alias resolution, an unprefixed name like "claude-sonnet-5" 404s.
 # `family` maps to the closest known AutoGen ModelFamily bucket (used for
@@ -55,7 +55,7 @@ _MODEL_INFO: dict[str, ModelInfo] = {
 
 
 class HubrisChatCompletionClient(OpenAIChatCompletionClient):
-    """An :class:`OpenAIChatCompletionClient` preconfigured for `Hubris <https://hubris.pw>`__.
+    """An :class:`OpenAIChatCompletionClient` preconfigured for `Hubris <https://hubris.pro>`__.
 
     Hubris is a ruble-billed, OpenAI-compatible LLM gateway giving access to
     400+ models (OpenAI, Anthropic, Google, and more) behind a single API key.
@@ -71,7 +71,7 @@ class HubrisChatCompletionClient(OpenAIChatCompletionClient):
             )
 
     For a model not in the built-in registry, pass ``model_info`` explicitly —
-    see the full catalog at https://hubris.pw/models. Model IDs always take
+    see the full catalog at https://hubris.pro/models. Model IDs always take
     the full ``vendor/model`` form shown there::
 
         from autogen_core.models import ModelFamily, ModelInfo
@@ -101,7 +101,7 @@ class HubrisChatCompletionClient(OpenAIChatCompletionClient):
                 msg = (
                     f"No built-in model_info for {model!r}. Pass model_info "
                     "explicitly — see the HubrisChatCompletionClient docstring "
-                    "or the catalog at https://hubris.pw/models. Model IDs use "
+                    "or the catalog at https://hubris.pro/models. Model IDs use "
                     "the full 'vendor/model' form shown there."
                 )
                 raise ValueError(msg)

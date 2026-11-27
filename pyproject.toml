@@ -4,8 +4,8 @@ build-backend = "hatchling.build"
 
 [project]
 name = "autogen-ext-hubris"
-version = "0.1.1"
-description = "AutoGen extension client preconfigured for Hubris (https://hubris.pw)"
+version = "0.1.2"
+description = "AutoGen extension client preconfigured for Hubris (https://hubris.pro)"
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.10,<3.14"
@@ -16,8 +16,8 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://hubris.pw"
-Documentation = "https://hubris.pw/docs/integrations/autogen"
+Homepage = "https://hubris.pro"
+Documentation = "https://hubris.pro/docs/integrations/autogen"
 Repository = "https://github.com/Aimagine-life/autogen-ext-hubris"
 Issues = "https://github.com/Aimagine-life/autogen-ext-hubris/issues"
 
